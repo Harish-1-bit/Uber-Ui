@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earn Money by Driving or Get a Ride Now | Uber India</title>
+    <link rel="icon" href="https://www.uber.com/_static/99c4bc580c8b57b7.ico">
+</head>
+<style>
+    @font-face {
+    font-family: "Uber Move Light";
+    src: url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.eot");
+    src: url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/79dd8fd82129493e2894679950d5b897.svg#Uber Move Light")format("svg");
+}
+
+@font-face {
+    font-family:"ubermovemedium";
+    src: url("UberMoveMedium.otf");
+}
+@font-face {
+    font-family: "Uberregular";
+    src: url("UberMove-Regular.ttf");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Uberregular";
+    scroll-behavior: smooth;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+nav{
+    z-index: 999;
+    position: sticky;
+    top: 0px;
+    padding-inline: 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 180px;
+    height: 10vh;
+    width: 100%;
+    background-color: black;
+    .nav-t1{
+        justify-content: space-evenly;
+        width: 20%;
+        display: flex;
+        gap: 25px;
+        align-items: center;
+        p{
+            letter-spacing: 1px;
+            color: white;
+        font-size: 0.9rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        svg{
+            padding-left: 11px;
+        }
+    }
+        p:nth-child(1){
+            padding-right: 7px;
+            font-size: 1.47rem;
+            font-weight: 600;
+        }
+    }
+    .nav-t2{
+        margin-right: 15px;
+        width: 20%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        p{
+            letter-spacing: 1px;
+            color: white;
+            font-weight: 900;
+            font-size: 0.88rem ;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        button{
+            background-color: white;
+            letter-spacing: 1px;
+            font-weight: 600;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: none;
+            width: 73px;
+            height: 36px;
+            font-weight: 00;
+        }
+    }
+}
+main{
+    background-color: #ffffff;
+    display: flex;
+    height: 680.2vh;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    .location{
+        padding-inline: 110px;
+    z-index: 50;
+background-color: white;
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: 90vh;
+        justify-content: space-between;
+        align-items: center;
+        p:nth-child(1){
+            span:nth-child(2){
+                margin-inline: 7px;
+                font-family: "Uberregular";
+                letter-spacing: 1px;
+                font-weight: 600;
+            }
+             span:nth-child(3){
+                text-decoration:underline ;
+                font-family: "Uberregular";
+                font-weight: 500;
+                font-weight: 0.1;
+             }
+        }
+        p:nth-child(2){
+            font-size: 3.4rem;
+            font-family: "ubermovemedium";
+            font-weight: 900;
+        }
+    }
+    .inp{
+        
+        padding-inline: 10px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        height: 7.6vh;
+        width: 75%;
+        justify-content: space-between;
+        background-color: #F3F3F3;
+        input{
+            border: 2px solid red;
+            outline: none;
+            font-family: "Uberregular";
+            font-size: 1.1rem;
+            background: none;
+            font-weight: 500;
+            border: none;
+        }
+    }
+    .inp--2{
+        
+        padding-inline: 10px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        height: 7.6vh;
+        width: 75%;
+        justify-content: flex-start;
+        background-color: #F3F3F3;
+        input{
+            border: 2px solid red;
+            outline: none;
+            font-family: "Uberregular";
+            font-size: 1.1rem;
+            background: none;
+            font-weight: 500;
+            border: none;
+        }
+    }
+    .inp2{
+        margin-top: 5px;
+        display: flex;
+        height: 12vh;
+        width: 75%;
+        justify-content: space-between;
+        gap:4px;
+        .date{
+            display: flex;
+            flex-direction: column;
+            justify-content:space-between;
+            height: 100%;
+            width: 50%;
+            p{
+                padding-bottom: 20px;
+                height: 20%;
+                width: 100%;
+                font-family: "Uberregular";
+                color: #5E5E5E;
+                font-weight: 00;
+                font-size: 0.99rem;
+            }
+            .inp-calender{
+                    border-radius: 10px;
+                    height: 80%;
+                    width: 98%;
+                    background-color: #F3F3F3;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding-inline: 10px;
+                    img{
+                        max-width: 30px;
+                        max-height:30px;
+                    }
+                    input{
+                        outline: none;
+                        font-size: 1.1rem;
+                        background: none;
+                        font-weight: 500;
+                        border: none;
+                        padding-left: 15px;
+                        }
+                    }
+                    
+                }
+            }
+        }
+        ::placeholder{
+            color: rgba(0, 0, 0, 0.733);
+        }
+.location-button{
+    background-color: white;
+    height: 20%;
+    display: flex;
+    width: 75%;
+    justify-content: space-between;
+    align-items: center;
+    button{
+        padding-block: 30px;
+        font-size: 1rem;
+        font-weight: 700;
+        border: none;
+        padding: 15px 25px;
+        color: white;
+        border-radius: 7px;
+        background-color: black;
+    }
+}
+
+.suggestion{
+    padding-inline: 110px;
+    z-index: 500;
+    background-color: white;
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    p{
+        font-size: 2.5rem;
+            font-family: "ubermovemedium";
+            font-weight: 900;
+    }
+.parent{
+    display: flex;
+    padding: 0px 10px 10px 0px;
+    display: grid;
+    grid-template-columns: repeat(3, 368px);
+    grid-template-rows: repeat(5, 165px);
+    gap: 20px;
+    flex-wrap:wrap;
+    .grid-box{
+        padding: 15px 0px 0px 15px;
+        display: flex;
+        border-radius: 10px;
+        background-color: #F3F3F3;
+        .text{
+            display: flex;
+            flex-direction: column;
+            width: 60%;
+            gap: 10px;
+            p:nth-child(1){
+                font-weight: 100;
+                font-size: 1.1rem;
+            }
+            p:nth-child(2){
+                width:100%;
+                font-size: 0.8rem;
+                font-family: "Uberregular";
+                font-weight: 100;
+            }
+            button{
+                margin-top: 20px;
+                border-radius: 20px;
+                border: none;
+                font-size: 0.9rem;
+                font-weight: 600;
+                letter-spacing: 1px;
+                height: 22%;
+                width: 35%;
+                background-color: white;
+            }
+        }
+        img{
+            height: 90%;
+            width: 37%;
+        }
+    }
+}
+}
+.see-prices{
+        box-shadow: rgba(0, 0, 0, 0.08) 0px -8px 20px 0px;
+    z-index: 10;
+    width: 100%;
+    height: 12vh;
+    position: fixed;
+    bottom: 0px;
+    background-color: white;
+    p{
+        padding-top: 13px;
+        text-align: center;
+        color: white;
+        border-radius: 10px;
+        height: 62%;
+        margin: 15px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        background-color: black;
+    }
+}
+.log-in{
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    .text{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        height: 100%;
+        width: 32%;
+        p:nth-child(1){
+            font-size: 2.4rem;
+            font-weight: 700;
+        }
+         p:nth-child(2){
+            color: black;
+            font-size: 1.1rem;
+         }
+         button{
+            font-size:1.1rem ;
+            font-weight: 600;
+            color: white;
+            background-color: black;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 10px;
+        }
+        span{
+            margin-left: 20px;
+            padding-bottom: 5px;
+            font-size: 1rem;
+            border-bottom: 1px solid silver;
+        }
+    }
+    img{
+        height: 100%;
+        width: 45%;
+    }
+}
+.benefits{
+    padding-top: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 85%;
+    height: 85vh;
+    gap: 30px;
+    margin-inline: 30px;
+    p{
+        font-size: 2.3rem;
+            font-family: "ubermovemedium";
+            font-weight: 900;
+    }
+    .benefit-box1{
+        background-color: #9DCDD6;
+        display: flex;
+        height: 94%;
+        width: 61.5%;
+        justify-content: space-between;
+        border-radius: 20px;
+        .box1-text1{
+            height: 100%;
+            padding-top:68px ;
+            padding-left: 35px;
+            width: 50%;
+            button{
+                margin-top: 22px;
+                width: 100%;
+                height: 16%;
+                border-radius: 10px;
+                color: white;
+                background-color: black;
+                border: none;
+                font-weight: 500;
+                font-size: 1.1rem;
+                letter-spacing: 1px;
+            }
+            p{
+                font-family: "ubermovemedium";
+                font-size: 2.3rem;
+                font-weight: 600;
+            }
+            .time{padding-top: 10px;
+                p{ 
+                    font-weight: 500;
+                    font-size: 1.1rem;
+                    letter-spacing: 1px;
+                }
+                    .inp2{
+                        margin-top: 5px;
+                        display: flex;
+                        width: 100%;
+                        justify-content: space-between;
+                        gap:4px;
+                        .date{
+                            display: flex;
+                            flex-direction: column;
+                            justify-content:space-between;
+                            height: 100%;
+                            width: 50%;
+                            p{
+                                padding-bottom: 25px;
+                                height: 20%;
+                    width: 100%;
+                    font-family: "Uberregular";
+                color: #5E5E5E;
+                font-weight: 00;
+                font-size: 0.99rem;
+            }
+            .inp-calender{
+                border-radius: 10px;
+                height: 80%;
+                    width: 98%;
+                    background-color: #F3F3F3;
+                    display: flex;
+                    align-items: center;
+                    padding-inline: 10px;
+                    img{
+                        max-width: 40%;
+                        max-height: 40%;
+                    }
+                    input{
+                        outline: none;
+                        font-size: 1.1rem;
+                        background: none;
+                        font-weight: 500;
+                        border: none;
+                        padding-left: 15px;
+                    }
+                }
+                
+            }
+        }
+    }
+}
+        img{
+            height: 100%;
+        }
+    }
+    .benefit-box2{
+        border-radius:20px ;
+        height: 75%;
+        width: 28.5%;
+        border:0.1px solid rgba(192, 192, 192, 0.144);
+        padding-top: 15px;
+        padding-left: 12px;
+
+        p:nth-child(1){
+            line-height: 23px;
+            font-family: "ubermovemedium";
+            font-weight: 600;
+            font-size: 1.25rem;
+            padding-bottom: 40px;
+        }
+        .features{
+            padding-left: 5px;
+            display: flex;
+            width: 100%;
+            justify-content: space-around;
+            align-items: center;
+            gap: 20px;
+            p{
+                padding-block: 10px;
+                border-bottom: 0.1px solid rgba(192, 192, 192, 0.144);
+                font-family: "Uberregular";
+                width: 78%;
+                font-size: 1rem;
+                font-weight:100 ;
+            }
+            img{
+                height: 20px;
+                width: 20px;
+            }
+        }
+        p:nth-child(3){
+            font-family: "Uberregular";
+            padding-top: 20px;
+            font-size: 1.1rem;
+            width: 23%;
+            padding-bottom: 3px;
+            color: #4B4B4B;
+            font-weight: 100;
+            border-bottom: 1px dotted #4B4B4B;
+        }
+    }
+}
+.need{
+    padding-top: 80px;
+    width: 85.5%; 
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    img{
+        width: 48.5%;
+    }
+    .need-text{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 23px;
+        width: 40%;
+        height: 100%;
+        p:nth-child(1){
+            letter-spacing: 1px;
+            font-family: "ubermovemedium";
+                font-size: 2.3rem;
+                font-weight: 600;
+        }
+        p:nth-child(2){
+            letter-spacing: 1px;
+            padding-block: 10px;
+            width: 96%;
+                font-family: "Uberregular";
+                font-size: 1rem;
+                font-weight:100 ;
+        }
+        button{
+            font-family: "ubermovemedium";
+            letter-spacing: 1px;
+            font-size:1rem ;
+            font-weight: 00;
+            color: white;
+            background-color: black;
+            border: none;
+            padding: 15px 22px;
+            border-radius: 10px;
+        }
+        span{
+            letter-spacing: 1px;
+            margin-left: 20px;
+            padding-bottom: 5px;
+            font-size: 1.07rem;
+            border-bottom: 1px solid silver;
+        }
+    }
+}
+.qr{
+    margin-top:70px;
+    width: 100%;
+    height: 65vh;
+    background-color: #F6F6F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .qr-box{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 85%;
+        height: 70%;
+        p{
+            letter-spacing: 1px;
+            font-family: "ubermovemedium";
+                font-size: 2.1rem;
+                font-weight: 600;
+        }
+        .qrbox-inside{
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            height: 70%;
+            .qr-1{
+                justify-content: space-between;
+                display: flex;
+                height: 100%;
+                width: 48.5%;
+                background-color: white;
+                padding: 23px 0px 23px 23px;
+                img{
+                    width: 28.5%;
+                    height: 97%;
+                }
+                .qr-text{
+                    margin-right: 25px;
+                    height: 100%;
+                    width: 63%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    img{
+                        height: 20px;
+                        width: 20px;
+                    }
+                    div{
+                        display: flex;
+                        flex-direction: column;
+                        gap: 5px;
+                        p:nth-child(1){
+                        color: black;
+                        font-size: 1.5rem;
+                    }
+                    p:nth-child(2){
+                        font-family: "Uberregular";
+                        font-size: 1rem;
+                        color: black;
+                        font-weight: 100;
+                    }
+                    }
+                }
+            }
+        }
+    }
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    height: 149vh;
+    width: 100%;
+    .footer-container{
+        width: 85%;
+        height: 81%;
+        
+        p:nth-child(1){
+            color: white;
+            padding-bottom: 40px;
+            font-size: 1.47rem;
+            font-weight: 00;
+        }
+        p:nth-child(2){
+            font-family: sans-serif;
+            color: white;
+        }
+        .foot-details{
+            margin-top: 85px;
+            width: 100%;
+            display: flex;
+            gap: 124px;
+            .foot-list{
+                display: flex;
+                flex-direction: column;
+                gap: 19px;
+                height: 50vh;
+                width: 15%;
+                p{
+                    letter-spacing: 1px;
+                    font-size: 0.9rem;
+                    color: white;
+                }
+                p:hover{
+                    color: #A7A7A7;
+                }
+                p:nth-child(1){
+                    letter-spacing: 1px;
+                    font-family: "ubermovemedium";
+                    font-size: 1.1rem;
+                    font-weight: 500;
+                    padding-bottom: 5px;
+                }
+                p:nth-child(1):hover{
+                    color: white;
+                }
+            }
+        }
+        
+    }
+    .social{
+        margin-top: 30px;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        .social-icons{
+            display: flex;
+            justify-content: space-between;
+            width: 42%;
+            svg{
+                border-radius: 10px;
+                padding-block: 15px;
+                padding-inline: 15px;
+                color: white;
+                transition: all 0.35s;
+            }
+            svg:hover{
+                background-color:#282828;
+            }
+        }
+        .lang-location{
+            display: flex;
+            align-items: center;
+            width: 19%;
+            justify-content: space-between;
+            p{
+                border-radius: 10px;
+                padding: 10px 12px;
+                font-family: "Uberregular";
+                display: flex;
+                align-items: center;
+                font-size:0.9rem;
+                font-weight: 500;
+                letter-spacing: 1px;
+                transition: all 0.35s;
+                svg{
+                    margin-right: 10px;
+                }
+            }
+            p:hover{
+                background-color:#282828;
+            }
+        }
+    }
+    .playstore{
+        margin-top: 15px;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        img{
+            width:140px;
+            height: 110px;
+        }
+    }
+    .last-section{
+        margin-top: 60px;
+        display: flex;
+        justify-content: space-between;
+        .privacy{
+            display: flex;
+            p{
+                padding-left: 40px;
+                color: #A8A8A8;
+                font-size: 0.8rem;
+            }
+            p:hover{
+                color: white;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1023px) and (min-width: 768px) {
+    nav {
+        padding-inline: 40px;
+        gap: 100px;
+    }
+    
+    nav .nav-t1 {
+        width: 25%;
+        gap: 20px;
+    }
+    
+    nav .nav-t2 {
+        width: 25%;
+        gap: 12px;
+    }
+    
+    main .location {
+        padding-inline: 60px;
+    }
+    
+    main .location p:nth-child(2) {
+        font-size: 3rem;
+    }
+    
+    .suggestion {
+        padding-inline: 60px;
+    }
+    
+    .suggestion .parent {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        max-width: 100%;
+    }
+    
+    .suggestion .parent .grid-box {
+        width: 100%;
+    }
+    
+    .benefits {
+        padding-left: 60px;
+    }
+    
+    .benefits .boxfeatures {
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+    
+    .benefits .benefit-box1 {
+        width: 90% !important;
+    }
+    
+    .benefits .benefit-box2 {
+        width: 90% !important;
+    }
+    
+    .need {
+        width: 90%;
+    }
+    
+    footer .footer-container .foot-details {
+        gap: 60px;
+    }
+    
+    footer .footer-container .foot-details .foot-list {
+        width: 20%;
+    }
+.pos{
+    display: none;
+}
+}
+.pos{
+    height: 44px;
+    position: absolute;
+    border-left: 1px solid black;
+    top:285px; left:128.5px;
+}
+@media screen and (max-width: 767px) {
+    .menu-toggle {
+        display: flex;
+    }
+    
+    nav {
+        padding-inline: 20px;
+        gap: 20px;
+        height: auto;
+        min-height: 10vh;
+        flex-wrap: wrap;
+    }
+    
+    nav .nav-t1 {
+        width: auto;
+        gap: 15px;
+        order: 1;
+    }
+    
+    nav .nav-t1 p:not(:first-child) {
+        display: none;
+    }
+    
+    nav .nav-t2 {
+        width: auto;
+        gap: 10px;
+        order: 2;
+    }
+    
+    nav .nav-t2 p {
+        font-size: 0.8rem;
+    }
+    
+    nav .nav-t2 button {
+        width: 60px;
+        height: 32px;
+        font-size: 0.8rem;
+    }
+    
+    main {
+        height: auto;
+    }
+    
+    main .location {
+        padding-inline: 20px;
+        height: auto;
+        min-height: 90vh;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+    
+    main .location .location-details {
+        width: 100% !important;
+        order: 1;
+    }
+    
+    main .location img {
+        width: 100% !important;
+        height: 250px !important;
+        object-fit: cover;
+        order: 2;
+    }
+    
+    main .location p:nth-child(2) {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    
+    main .inp {
+        width: 100%;
+        height: 60px;
+    }
+    main .inp--2 {
+        width: 100%;
+        height: 60px;
+    }
+    
+    main .inp input {
+        
+        font-size: 1rem;
+    }
+    
+    main .inp2 {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    main .inp2 .date {
+        width: 100%;
+    }
+    
+    main .inp2 .date .inp-calender {
+        width: 100%;
+        height: 60px;
+        img{
+            height: 10px;
+            width: 10px;
+        }
+    }
+    
+    .location-button {
+        width: 100% !important;
+        flex-direction: column;
+        gap: 20px;
+        align-items: stretch !important;
+    }
+    
+    .location-button button {
+        width: 100%;
+        padding: 18px;
+        font-size: 1.1rem;
+    }
+    
+    .location-button p {
+        text-align: center;
+        font-size: 14px !important;
+    }
+    
+    .pos {
+
+        height: 50px;
+        display:block;
+        top: 195px;
+        left: 39px;
+    }
+    
+    .suggestion {
+        padding-inline: 20px;
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .suggestion p {
+        font-size: 2rem;
+    }
+    
+    .suggestion .parent {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+    
+    .suggestion .parent .grid-box {
+        width: 100%;
+        padding: 20px;
+        min-height: 140px;
+    }
+    
+    .suggestion .parent .grid-box .text {
+        width: 65%;
+    }
+    
+    .suggestion .parent .grid-box .text button {
+        width: 50%;
+        height: 40px;
+        margin-top: 15px;
+    }
+    
+    .suggestion .parent .grid-box img {
+        width: 30%;
+    }
+    
+    .see-prices {
+        width: 100%;
+        height: 80px;
+    }
+    
+    .see-prices p {
+        margin: 10px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+    }
+    
+    .log-in {
+        height: auto;
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .log-in .text {
+        width: 100%;
+        gap: 20px;
+    }
+    
+    .log-in .text p:nth-child(1) {
+        font-size: 2rem;
+    }
+    
+    .log-in .text p:nth-child(2) {
+        font-size: 1rem;
+    }
+    
+    .log-in .text div {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .log-in .text button {
+        margin-bottom: 20px;
+        width: 100%;
+        padding: 15px;
+    }
+    
+    .log-in .text span {
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .log-in img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+    
+    .benefits {
+       padding: 40px 20px;
+        height: fit-content;
+        gap:0px
+        
+    }
+    
+    .benefits p {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    
+    .benefits .boxfeatures {
+        flex-direction: column !important;
+        gap: 20px !important;
+        width: 100% !important;
+    }
+    
+    .benefits .benefit-box1 {
+        display: flex;
+        width: 100% !important;
+        height: 125vh !important;
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .benefits .benefit-box1 .box1-text1 {
+        height: 0%;
+        margin: 0;
+        width: 100%;
+        padding: 0;
+    }
+    
+    .benefits .benefit-box1 .box1-text1 p {
+        font-size: 1.8rem;
+    }
+    
+    .benefits .benefit-box1 .box1-text1 .time .inp2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .benefits .benefit-box1 .box1-text1 .time .inp2 .date {
+        width: 100%;
+    }
+    .benefits .benefit-box1 .box1-text1 .time .inp2 .date p {
+        width: 100%;
+        padding-bottom: 0px;
+    }
+    .benefits .benefit-box1 .box1-text1 .time .inp2 .date .inp-calender {
+        width: 100%;
+        height: 40px;
+        margin-top: 10px;
+    }
+    
+    .benefits .benefit-box1 .box1-text1 button {
+        width: 100%;
+        height: 50px;
+        margin-top: 20px;
+    }
+    
+    .benefits .benefit-box1 img {
+        width: 100%;
+        height: 30%;
+        object-fit: cover;
+    }
+    
+    .benefits .benefit-box2 {
+        width: 100% ;
+        height: auto ;
+        padding: 20px;
+    }
+    
+    .benefits .benefit-box2 .features {
+        padding-left: 0;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .benefits .benefit-box2 .features p {
+        width: 100%;
+        font-size: 0.9rem;
+    }
+    
+    .need {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .need img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .need .need-text {
+        width: 100%;
+        gap: 20px;
+    }
+    
+    .need .need-text p:nth-child(1) {
+        font-size: 2rem;
+    }
+    
+    .need .need-text p:nth-child(2) {
+        width: 100%;
+        font-size: 1rem;
+    }
+    
+    .need .need-text div {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .need .need-text button {
+        margin-bottom: 20px;
+        width: 100%;
+        padding: 15px;
+    }
+    
+    .need .need-text span {
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .qr {
+        height: auto;
+        padding: 40px 20px;
+    }
+    
+    .qr .qr-box {
+        width: 100%;
+        gap: 30px;
+    }
+    
+    .qr .qr-box p {
+        font-size: 2rem;
+    }
+    
+    .qr .qr-box .qrbox-inside {
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+    
+    .qr .qr-box .qrbox-inside .qr-1 {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+    
+    .qr .qr-box .qrbox-inside .qr-1 img:first-child {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .qr .qr-box .qrbox-inside .qr-1 .qr-text {
+        width: calc(100% - 100px);
+        margin-right: 0;
+    }
+    
+    .qr .qr-box .qrbox-inside .qr-1 .qr-text div p:nth-child(1) {
+        font-size: 1.2rem;
+    }
+    
+    footer {
+        height: 300vh;
+        padding: 40px 0;
+    }
+    
+    footer .footer-container {
+        width: 95%;
+        height: auto;
+    }
+    
+    footer .footer-container .foot-details {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 40px;
+    }
+    
+    footer .footer-container .foot-details .foot-list {
+        width: 100%;
+        height: auto;
+    }
+    
+    footer .footer-container .social {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    footer .footer-container .social .social-icons {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    
+    footer .footer-container .social .lang-location {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    footer .footer-container .playstore {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    footer .footer-container .playstore img {
+        width: 160px;
+        height: 60px;
+    }
+    
+    footer .footer-container .last-section {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    footer .footer-container .last-section .privacy {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    footer .footer-container .last-section .privacy p {
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    button, .nav-t2 p, .location-button p {
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+    
+    input {
+        font-size: 16px;
+    }
+}
+
+</style>
+<body>
+<nav>
+    <div class="nav-t1">
+        <p>Uber</p>
+        <p class="ride">Ride</p>
+        <p>Drive</p>
+        <p>Business</p>
+        <p><span>About</span><svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M18 8v3.8l-6 4.6-6-4.6V8l6 4.6L18 8Z" fill="currentColor"></path></svg></p>
+    </div>
+    <div class="nav-t2">
+        <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 1C5.9 1 1 5.9 1 12s4.9 11 11 11 11-4.9 11-11S18.1 1 12 1Zm8 11c0 .7-.1 1.4-.3 2-.6-1.5-1.6-3.1-3-4.7l1.8-1.8c1 1.3 1.5 2.8 1.5 4.5ZM6.5 6.5c1.3 0 3.6.8 6 2.9l-3.2 3.2C7.1 9.8 6.5 7.5 6.5 6.5Zm8.1 5c2.3 2.7 2.9 5 2.9 6-1.3 0-3.6-.8-6-2.9l3.1-3.1Zm1.9-6.1-1.9 1.9c-1.6-1.4-3.2-2.4-4.7-3 .7-.2 1.3-.3 2-.3 1.8 0 3.3.5 4.6 1.4ZM4 12c0-.7.1-1.4.3-2 .6 1.5 1.6 3.1 3 4.7l-1.8 1.8C4.5 15.2 4 13.7 4 12Zm3.5 6.6 1.9-1.9c1.6 1.4 3.2 2.4 4.7 3-.7.2-1.3.3-2 .3-1.8 0-3.3-.5-4.6-1.4Z" fill="currentColor"></path></svg><span>EN</span></p>
+        <p>Help</p>
+        <p>Log in</p>
+        <button>Sign up</button>
+    </div>
+</nav>
+<main>
+    <section class="location">
+       <div class="location-details" style="display: flex; flex-direction: column; gap: 15px; background-color: white;">
+         <p><svg aria-hidden="true" fill="currentColor" focusable="false" height="0.85em" width="0.85em" viewBox="0 0 14 14" color="black" class="css-jZqiAM"><path d="M10.9081 2.21665C8.74974 0.0583171 5.24974 0.0583171 3.09141 2.21665C0.933073 4.37498 0.933073 7.93332 3.09141 10.0917L6.99974 14L10.9081 10.0333C13.0664 7.93332 13.0664 4.37498 10.9081 2.21665ZM6.99974 7.29165C6.35807 7.29165 5.83307 6.76665 5.83307 6.12498C5.83307 5.48332 6.35807 4.95832 6.99974 4.95832C7.64141 4.95832 8.16641 5.48332 8.16641 6.12498C8.16641 6.76665 7.64141 7.29165 6.99974 7.29165Z"></path></svg><span>Indore, IN</span><span>Change city</span></p>
+        <p>Go anywhere with <br> Uber</p>
+        <div class="inp">
+            <div style="display: flex; align-items: center;">
+                <svg  width="20" height="20" viewBox="0 0 24 24" fill="none" data-baseweb="icon"><title>search</title><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" fill="currentColor"></path></svg>
+            <input type="text" placeholder="Pickup location">
+            </div>
+            <svg width="3em" height="1.4em" viewBox="0 0 24 24" fill="none" aria-label="Auto-fill my location" class="pe-location-fetch css-bOZeEP" role="button" tabindex="0"><path d="M10.5 13.5.5 11 21 3l-8 20.5-2.5-10Z" fill="currentColor"></path></svg>
+        </div>
+        <div class="pos"></div>
+        <div class="inp--2">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" data-baseweb="icon"><title>search</title><path fill-rule="evenodd" clip-rule="evenodd" d="M17 7H7v10h10V7Z" fill="currentColor"></path></svg>
+            <input type="text" placeholder="Dropoff location">
+        </div>
+        <div class="inp2">
+            <div class="date">
+                <p>Date</p>
+                <div class="inp-calender">
+                    <img src="https://www.uber-assets.com/image/upload/v1542247607/assets/e1/2eddee-f082-49f7-a5fc-22c17977de50/original/calendar-filled.svg" alt="">
+                    <input type="text" placeholder="Today">
+                </div>
+            </div>
+            <div class="date">
+                <p>Now</p>
+                <div class="inp-calender">
+                    <img src="clock.png" alt="">
+                    <input type="text" placeholder="Now">
+                 
+                </div>
+            </div>
+        </div>
+        <div class="location-button">
+            <button>See prices</button>
+            <p style="font-size: 16px; font-weight: 300; font-family: Uberregular; border-bottom: 1px solid grey; padding-bottom: 4px;">Log in to see your recent activity</p>
+        </div>
+       </div>
+       <img style="height: 380px; width: 580px;" src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_448,w_672/v1712926828/assets/a3/cf8564-e2a6-418c-b9b0-65dd285c100b/original/3-2-ridesharing-new.jpg" alt="">
+    </section>
+
+<section class="suggestion">
+    <p>Suggestions</p>
+<div class="parent">
+    <div class="div1 grid-box">
+        <div class="text">
+            <p>Ride</p>
+            <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+            <button>Details</button>
+        </div>
+        <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+    </div>
+    <div class="div2 grid-box">
+                <div class="text">
+            <p>Reserve</p>
+            <p>Reserve your ride in advance so you can relax on the day of your trip.</p>
+            <button>Details</button>
+        </div>
+        <img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt="">
+    </div>
+    <div class="div3 grid-box">
+                        <div class="text">
+            <p>Intercity</p>
+            <p>Get convenient, affordable outstation cabs anytime at your door.</p>
+            <button>Details</button>
+        </div>
+        <img src="https://mobile-content.uber.com/launch-experience/intercity.png" alt="">
+    </div>
+    <div class="div4 grid-box">
+                                <div class="text">
+            <p>Rentals</p>
+            <p>Request a trip for a block of time and make multiple stops.</p>
+            <button>Details</button>
+        </div>
+        <img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt="">
+    </div>
+</div>
+</section>
+<div class="see-prices">
+    <p>See prices</p>
+</div>
+
+<section class="log-in">
+    <div class="text">
+        <p>Log in to see your account details</p>
+        <p>View past trips, tailored suggestions, support resources, and more.</p>
+        <div>
+        <button>Log in to you account</button><span>Create an account</span>
+        </div>
+    </div>
+    <img src="https://www.uber-assets.com/image/upload/v1753139368/assets/85/0e6b6d-a29e-4960-bcab-46de99547d24/original/Signup-roundededge-1.svg" alt="">
+</section>
+<section class="benefits" style="">
+    <p>Plan for later</p>
+<div class="boxfeatures" style="display: flex; width: 100%; gap: 25px;">   
+     <div class="benefit-box1">
+        <div class="box1-text1">
+            <p>Get your ride right with Uber Reserve</p>
+            <div class="time">
+                <p>Choose date and time</p>
+                <div class="inp2">
+            <div class="date">
+                <p>Date</p>
+                <div class="inp-calender">
+                    <img src="https://www.uber-assets.com/image/upload/v1542247607/assets/e1/2eddee-f082-49f7-a5fc-22c17977de50/original/calendar-filled.svg" alt="">
+                    <input type="text" placeholder="Date">
+                </div>
+            </div>
+            <div class="date">
+                <p>Time</p>
+                <div class="inp-calender">
+                    <img src="clock.png" alt="">
+                    <input type="text" placeholder="Time">
+                    <img style="height: 15px; width: 15px; position: relative; right: 7vw;" src="Screenshot 2025-07-26 215154.png" alt="">
+                </div>
+            </div>
+        </div>
+            </div>
+            <button>Next</button>
+        </div>
+        <img src="https://www.uber-assets.com/image/upload/v1709643470/assets/51/52cc71-a5b0-4fbd-aeb8-bee896efcd48/original/image-9.png" alt="">
+    </div>
+    <div class="benefit-box2">
+        <p>Benefits</p>
+        <div class="list-features">
+            <div class="features">
+                <img src="https://www.uber-assets.com/image/upload/v1542247607/assets/e1/2eddee-f082-49f7-a5fc-22c17977de50/original/calendar-filled.svg" alt="">
+                <p>Choose your exact pickup time up to 90 days in advance.</p>
+            </div>
+            <div class="features">
+                <img src="https://www.uber-assets.com/image/upload/v1535564184/assets/30/f5ecd4-8ccf-44d0-9976-2833f69df8a9/original/anytime.svg" alt="">
+                <p>Extra wait time included to meet your ride.</p>
+            </div>
+            <div class="features">
+                <img src="https://www.uber-assets.com/image/upload/v1542248530/assets/45/ebda59-6a0d-41e3-a924-0dbbce078029/original/credit_card-filled.svg" alt="">
+                <p>Cancel at no charge up to 60 minutes in advance.</p>
+            </div>
+        </div>
+        <p>See item</p>
+    </div></div>
+</section>
+<div class="need">
+    <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_576,w_576/v1684855112/assets/96/4dd3d1-94e7-481e-b28c-08d59353b9e0/original/earner-illustra.png" alt="">
+    <div class="need-text">
+        <p>Drive when you want, make what you need</p>
+        <p>Make money on your schedule with deliveries or rides—or both. You can use your own car or choose a rental through Uber.</p>
+        <div>
+        <button>Get started</button><span>Already have an account? Sign in</span>
+        </div>
+    </div>
+</div>
+<div class="need">
+    <div class="need-text">
+        <p>The Uber you know, reimagined for business</p>
+        <p>Uber for Business is a platform for managing global rides and meals, and local deliveries, for companies of any size.</p>
+        <div>
+            <button>Get started</button><span>Check out our solutions</span>
+        </div>
+    </div>
+    <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_576,w_576/v1684887108/assets/76/baf1ea-385a-408c-846b-59211086196c/original/u4b-square.png" alt="">
+</div>
+<div class="need">
+    <div class="need-text">
+        <p>Make money by renting out your car</p>
+        <p>Connect with thousands of drivers and earn more per week with Uber's free fleet management tools.</p>
+        <div>
+            <button>Get started</button>
+        </div>
+    </div>
+    <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_576,w_576/v1696243819/assets/18/34e6fd-33e3-4c95-ad7a-f484a8c812d7/original/fleet-management.jpg" alt="">
+    
+    </div>
+</div>
+<div class="qr">
+    <div class="qr-box">
+        <p>It's easier in the apps</p>
+        <div class="qrbox-inside">
+            <div class="qr-1">
+                <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_1152,w_1152/v1690807720/assets/a5/9986ad-0d9f-4396-8539-389bce97f579/original/Final-Download-Uber-App.png" alt="">
+                <div class="qr-text">
+        <div>
+            <p>Download the Uber app</p>
+            <p>Scan to Download</p>
+        </div>
+        <img src="arrow.png" alt="">
+            </div></div>
+            <div class="qr-1">
+                <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_1152,w_1152/v1690813624/assets/50/e85531-2f7e-4ee7-92d4-e39a6801ee2b/original/QR_https___t.uber.com_download-driver-app.png" alt="">
+                <div class="qr-text">
+        <div>
+            <p>Download the Driver app</p>
+            <p>Scan to Download</p>
+        </div>
+        <img src="arrow.png" alt="">
+            </div>
+    </div>
+</div>
+</main>
+<footer>
+    <div class="footer-container">
+        <p>Uber</p>
+        <p>Visiting Help Center</p>
+        <div class="foot-details">
+            <div class="foot-list">
+                <p>Company</p>
+                <p>About us</p>
+                <p>Our offerings</p>
+                <p>Newsroom</p>
+                <p>Invertors</p>
+                <p>Blog</p>
+                <p>Careers</p>
+            </div>
+            <div class="foot-list">
+                <p>Products</p>
+                <p>Ride</p>
+                <p>Drive</p>
+                <p>Eat</p>
+                <p>Uber for Business</p>
+                <p>Uber Freight</p>
+                <p>Gift card</p>
+                <p>Uber health</p>
+            </div>
+            <div class="foot-list">
+                <p>Global citizenship</p>
+                <p>Safety</p>
+                <p>Sustainbility</p>
+            </div>
+            <div class="foot-list">
+                <p>Travel</p>
+                <p>Reserve</p>
+                <p>Airports</p>
+                <p>Cities</p>
+            </div>
+        </div>
+        <div class="social">
+            <div class="social-icons">
+                <svg width="2.9em" height="2.9em" viewBox="0 0 24 24" fill="none"><title>facebook</title><path d="M21.79 1H2.21C1.54 1 1 1.54 1 2.21v19.57c0 .68.54 1.22 1.21 1.22h10.54v-8.51H9.9v-3.33h2.86V8.71c0-2.84 1.74-4.39 4.27-4.39.85 0 1.71.04 2.56.13v2.97h-1.75c-1.38 0-1.65.65-1.65 1.62v2.12h3.3l-.43 3.33h-2.89V23h5.61c.67 0 1.21-.54 1.21-1.21V2.21C23 1.54 22.46 1 21.79 1Z" fill="currentColor"></path></svg>
+                <svg width="2.9em" height="2.9em" viewBox="0 0 24 24" fill="none"><title>twitter</title><path d="M14.094 10.317 22.28 1H20.34l-7.11 8.088L7.557 1H1.01l8.583 12.231L1.01 23H2.95l7.503-8.543L16.446 23h6.546M3.649 2.432h2.978L20.34 21.639h-2.98" fill="currentColor"></path></svg>
+                <svg width="2.9em" height="2.9em" viewBox="0 0 24 24" fill="none"><title>youtube</title><path d="M23 12s0-3.85-.46-5.58c-.25-.95-1-1.7-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46c-.95.25-1.69 1.01-1.94 1.96C1 8.15 1 12 1 12s.04 3.85.5 5.58c.25.95 1 1.7 1.95 1.96 1.71.46 8.59.46 8.59.46s6.88 0 8.6-.46c.95-.25 1.69-1.01 1.94-1.96.46-1.73.42-5.58.42-5.58Zm-13 3.27V8.73L15.5 12 10 15.27Z" fill="currentColor"></path></svg>
+                <svg width="2.9em" height="2.9em" viewBox="0 0 24 24" fill="none"><title>linkedin</title><path d="M21.37 1H2.62C1.73 1 1 1.71 1 2.58v18.83c0 .88.73 1.59 1.62 1.59h18.75c.9 0 1.63-.71 1.63-1.59V2.58C23 1.71 22.27 1 21.37 1ZM7.53 19.75H4.26V9.25h3.27v10.5ZM5.89 7.81C4.85 7.81 4 6.96 4 5.92s.84-1.89 1.89-1.89c1.04 0 1.89.85 1.89 1.89.01 1.04-.84 1.89-1.89 1.89Zm13.86 11.94h-3.26v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7v5.19H9.57V9.26h3.13v1.43h.04c.44-.83 1.5-1.7 3.09-1.7 3.3 0 3.91 2.17 3.91 5v5.76h.01Z" fill="currentColor"></path></svg>
+                <svg width="2.9em" height="2.9em" viewBox="0 0 24 24" fill="none"><title>instagram</title><g fill="currentColor"><path d="M21.15 2.85C19.05.74 16.23 1 12 1 8.04 1 5 .69 2.85 2.85.74 4.95 1 7.77 1 12c0 3.95-.31 7 1.85 9.15C4.95 23.26 7.77 23 12 23c3.96 0 7 .31 9.15-1.85C23.25 19.05 23 16.23 23 12c0-4.31.24-7.07-1.85-9.15Zm-1.4 16.9c-1.37 1.37-3.18 1.27-7.75 1.27-4.29 0-6.34.15-7.75-1.27-1.44-1.44-1.27-3.51-1.27-7.75 0-4.23-.15-6.33 1.27-7.75C5.66 2.84 7.6 2.98 12 2.98c4.23 0 6.33-.15 7.75 1.27 1.38 1.38 1.27 3.22 1.27 7.75 0 4.24.15 6.34-1.27 7.75Z"></path><path d="M12 6.35a5.65 5.65 0 1 0 .001 11.301A5.65 5.65 0 0 0 12 6.35Zm0 9.32c-2.02 0-3.67-1.64-3.67-3.67 0-2.03 1.64-3.67 3.67-3.67 2.03 0 3.67 1.64 3.67 3.67 0 2.02-1.65 3.67-3.67 3.67ZM17.87 4.81c-.73 0-1.32.59-1.32 1.32 0 .73.59 1.32 1.32 1.32.73 0 1.32-.59 1.32-1.32 0-.73-.59-1.32-1.32-1.32Z"></path></g></svg>
+            </div>
+            <div class="lang-location">
+                <p ><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><title>Globe</title><path d="M12 1C5.9 1 1 5.9 1 12s4.9 11 11 11 11-4.9 11-11S18.1 1 12 1Zm8 11c0 .7-.1 1.4-.3 2-.6-1.5-1.6-3.1-3-4.7l1.8-1.8c1 1.3 1.5 2.8 1.5 4.5ZM6.5 6.5c1.3 0 3.6.8 6 2.9l-3.2 3.2C7.1 9.8 6.5 7.5 6.5 6.5Zm8.1 5c2.3 2.7 2.9 5 2.9 6-1.3 0-3.6-.8-6-2.9l3.1-3.1Zm1.9-6.1-1.9 1.9c-1.6-1.4-3.2-2.4-4.7-3 .7-.2 1.3-.3 2-.3 1.8 0 3.3.5 4.6 1.4ZM4 12c0-.7.1-1.4.3-2 .6 1.5 1.6 3.1 3 4.7l-1.8 1.8C4.5 15.2 4 13.7 4 12Zm3.5 6.6 1.9-1.9c1.6 1.4 3.2 2.4 4.7 3-.7.2-1.3.3-2 .3-1.8 0-3.3-.5-4.6-1.4Z" fill="currentColor"></path></svg>English</p>
+                <p ><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><title>Location marker</title><path d="M18.7 3.8C15 .1 9 .1 5.3 3.8c-3.7 3.7-3.7 9.8 0 13.5L12 24l6.7-6.8c3.7-3.6 3.7-9.7 0-13.4ZM12 12.5c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Z" fill="currentColor"></path></svg>Location</p>
+            </div>
+        </div>
+        <div class="playstore">
+            <img src="https://d1a3f4spazzrp4.cloudfront.net/uber-com/1.3.8/d1a3f4spazzrp4.cloudfront.net/illustrations/app-store-google-4d63c31a3e.svg" alt="">
+            <img src="https://d1a3f4spazzrp4.cloudfront.net/uber-com/1.3.8/d1a3f4spazzrp4.cloudfront.net/illustrations/app-store-apple-f1f919205b.svg" alt="">
+        </div>
+        <div class="last-section">
+            <p style="font-size: 0.8rem;color: #A8A8A8;">© 2025 Uber Technologies Inc.</p>
+            <div class="privacy">
+                <p>Privacy</p>
+                <p>Accessibility</p>
+                <p>Terms</p>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
